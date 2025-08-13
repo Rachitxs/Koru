@@ -27,7 +27,7 @@ This app is a **personal finance tracker** that’s fast, lightweight, and desig
 
 I wanted to solve a personal problem: keeping track of where my money goes.
 
-But more than that, I built **Accrue** to strengthen my skills in:
+But more than that, I built **Koru** to strengthen my skills in:
 
 - Designing clean user experiences
 - Structuring scalable full-stack projects
@@ -84,7 +84,7 @@ accrue/
 
 ```bash
 # Clone the repo
-git clone https://github.com/winshaurya1/accrue.git
+git clone https://github.com/Rachitxs/Koru.git
 cd accrue
 
 # Install frontend
@@ -131,7 +131,7 @@ Make sure to add a `.env` file for MongoDB URI in the server folder.
 
 Let’s talk design, code, and collaboration.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shaurya%20Mishra-blue?logo=linkedin)](https://www.linkedin.com/in/rachit-goyal-55b05022a/)  
-[![GitHub](https://img.shields.io/badge/GitHub-winshaurya-black?logo=github)](https://github.com/Rachitxs)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Rachit%20Goyal-blue?logo=linkedin)](https://www.linkedin.com/in/rachit-goyal-55b05022a/)  
+[![GitHub](https://img.shields.io/badge/GitHub-Rachitxs-black?logo=github)](https://github.com/Rachitxs)
 
 ---
