@@ -1,5 +1,4 @@
-
-# 💰 Accrue – Smart Personal Finance Tracker
+# 💰 Koru – Smart Personal Finance Tracker
 
 [![React](https://img.shields.io/badge/Frontend-React-61DAFB?logo=react)](https://reactjs.org/)
 [![TailwindCSS](https://img.shields.io/badge/Style-Tailwind_CSS-06B6D4?logo=tailwindcss)](https://tailwindcss.com/)
@@ -12,17 +11,13 @@
 
 ---
 
-
-
 https://github.com/user-attachments/assets/0f572fd8-8b23-47c5-9251-144426aaabaf
-
-
 
 ---
 
 ## 🧠 About This Project
 
-Hi, I’m Shaurya Mishra – a frontend-focused developer with a design-driven approach to problem-solving. **Accrue** was built to combine intuitive UI/UX with real-world utility in the finance domain.
+Hi, I’m Rachit Goyal – a frontend-focused developer with a design-driven approach to problem-solving. **Koru** was built to combine intuitive UI/UX with real-world utility in the finance domain.
 
 This app is a **personal finance tracker** that’s fast, lightweight, and designed with responsiveness and clean interaction in mind.
 
@@ -33,6 +28,7 @@ This app is a **personal finance tracker** that’s fast, lightweight, and desig
 I wanted to solve a personal problem: keeping track of where my money goes.
 
 But more than that, I built **Accrue** to strengthen my skills in:
+
 - Designing clean user experiences
 - Structuring scalable full-stack projects
 - Exploring background jobs and async logic (with **Inngest** integration potential)
@@ -45,7 +41,7 @@ But more than that, I built **Accrue** to strengthen my skills in:
 - 📥 Add income and expenses
 - 🧾 Categorize them by tag (e.g., Food, Rent, Salary)
 - 📊 Track totals with summaries
-- 🔐 sleek drag and drop feature 
+- 🔐 sleek drag and drop feature
 - 🌐 Fully responsive, mobile-friendly design
 - ⚙️ API-first backend with modular Express routes
 - 🔁 Potential for async processing using [Inngest](https://www.inngest.com)
@@ -54,17 +50,15 @@ But more than that, I built **Accrue** to strengthen my skills in:
 
 ## 🧰 Tech Stack
 
-| Layer        | Tools |
-|--------------|-------|
-| **Frontend** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="20"/> React, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="20"/> Tailwind CSS, <img src="https://vitejs.dev/logo.svg" width="20"/> Vite |
-| **Backend**  | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="20"/> Node.js, Express |
-| **Database** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="20"/> MongoDB |
-| **Auth**     | <img src="https://jwt.io/img/pic_logo.svg" width="20"/> JWT |
-| **Background Jobs** | <img src="https://www.inngest.com/favicon.ico" width="20"/> Inngest (future integration) |
+| Layer               | Tools                                                                                                                                                                                                                                                                                          |
+| ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Frontend**        | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="20"/> React, <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" width="20"/> Tailwind CSS, <img src="https://vitejs.dev/logo.svg" width="20"/> Vite |
+| **Backend**         | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="20"/> Node.js, Express                                                                                                                                                                         |
+| **Database**        | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="20"/> MongoDB                                                                                                                                                                                |
+| **Auth**            | <img src="https://jwt.io/img/pic_logo.svg" width="20"/> JWT                                                                                                                                                                                                                                    |
+| **Background Jobs** | <img src="https://www.inngest.com/favicon.ico" width="20"/> Inngest (future integration)                                                                                                                                                                                                       |
 
 ---
-
-
 
 ## 🔍 Project Structure
 
@@ -137,8 +131,7 @@ Make sure to add a `.env` file for MongoDB URI in the server folder.
 
 Let’s talk design, code, and collaboration.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shaurya%20Mishra-blue?logo=linkedin)](https://www.linkedin.com/in/shaurya-mishra-0b4751204/)  
-[![GitHub](https://img.shields.io/badge/GitHub-winshaurya-black?logo=github)](https://github.com/winshaurya)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Shaurya%20Mishra-blue?logo=linkedin)](https://www.linkedin.com/in/rachit-goyal-55b05022a/)  
+[![GitHub](https://img.shields.io/badge/GitHub-winshaurya-black?logo=github)](https://github.com/Rachitxs)
 
 ---
-

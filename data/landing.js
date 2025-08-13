@@ -10,11 +10,11 @@ import {
 // Stats Data
 export const statsData = [
   {
-    value: "50K+",
+    value: "37K+",
     label: "Active Users",
   },
   {
-    value: "$2B+",
+    value: "$5M+",
     label: "Transactions Tracked",
   },
   {
